@@ -1,1 +1,1 @@
-
+pip install  numpy, pandas, scipy, jupyter, matplotlib, seaborn, plotly, sweetviz
