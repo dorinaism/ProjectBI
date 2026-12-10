@@ -6,4 +6,6 @@ Use Python 3.12. From the project folder, install the dependencies and launch Ju
 python -m pip install -r requirements.txt
 jupyter 
 
+## Run the notebook
+
 
