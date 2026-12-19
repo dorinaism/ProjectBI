@@ -4,7 +4,8 @@ The project uses the supplied smart_hospital_appointment_dataset.csv as its sour
 ## Setup
 Use Python 3.12. From the project folder, install the dependencies and launch Jupyter:
 python -m pip install -r requirements.txt
-jupyter 
+
+python -m notebook
 
 ## Run the notebook
 
