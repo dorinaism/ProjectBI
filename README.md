@@ -8,6 +8,5 @@ python -m pip install -r requirements.txt
 
 python -m notebook
 
-## Run the notebook
 
 
